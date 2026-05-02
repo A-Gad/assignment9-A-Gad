@@ -5,7 +5,7 @@ SRC_URI = "git://github.com/A-Gad/assignment3-and-later-A-Gad.git;protocol=ssh;b
 SRC_URI += "file://S97aesdchar"
 
 PV = "1.0+git${SRCPV}"
-SRCREV = "e7c8438749eea1702c28194335c57c5a7da59aad"
+SRCREV = "789a0f116d2e354b3d0c0de6c23bc1dbe3398624"
 
 S = "${WORKDIR}/git"
 
